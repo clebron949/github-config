@@ -18,7 +18,7 @@ ssh-keygen -t rsa -b 4096 -C ""
 
 Press Enter to accept the default location if it's available, then choose a passphrase. If the filename is already in use, choose a different name to keep the existing key. Use your chosen filename in the remaining commands.
 
-## 3. Load the key and copy the public key
+## 3. Load the key and copy the public key (optional)
 
 If an SSH agent is already running, skip the first command.
 
